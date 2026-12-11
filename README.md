@@ -5,7 +5,7 @@
 
 ## About Me
 
-IT professional currently completing a degree in Information Security at CEUB, Brazil.
+IT professional who completed a Technology Degree in Information Security at CEUB, Brazil, in December 2026.
 
 I have previous experience in web development, programming instruction, technical support, and remote operations.
 
@@ -60,7 +60,9 @@ I am currently transitioning into cybersecurity, with a particular interest in d
 
 Centro Universitário de Brasília (CEUB)
 
-Currently completing the degree.
+February 2024 – December 2026
+
+**Status:** Academically completed.
 
 ## Courses & Training
 

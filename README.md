@@ -64,11 +64,15 @@ Currently completing the degree.
 
 ## Courses & Training
 
-| Course | Duration |
-| :--- | :---: |
-| CIS Controls | 25 hours |
-| Brazilian General Data Protection Law (LGPD) | 15 hours |
-| Digital Transformation | 20 hours |
+All courses completed at Enap — Brazilian National School of Public Administration (Escola Virtual.Gov).
+
+| Course | Duration | Completion |
+| :--- | :---: | :---: |
+| Fundamentos da Segurança Cibernética - Introdução ao CIS Controls | 25 hours | Oct 2026 |
+| Segurança da Informação no contexto da transformação digital | 20 hours | Oct 2026 |
+| Fundamentos da Lei Geral de Proteção de Dados (LGPD) | 15 hours | Oct 2026 |
+
+**Total training: 60 hours.**
 
 ## Featured Projects
 
@@ -88,6 +92,7 @@ Currently completing the degree.
 
 ## Connect with Me
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Israel_Elias-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/israeleliasrp)
 [![GitHub](https://img.shields.io/badge/GitHub-israelelias-181717?style=flat-square&logo=github)](https://github.com/israelelias)
 
 Based in Brasília, Brazil.
